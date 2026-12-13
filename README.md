@@ -198,6 +198,7 @@ LeetCode solutions for DSA and competitive programming practice.
 ## Depth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/lowkeyprisha/Leetcode/tree/master/0133-clone-graph) |
 | [1254-number-of-closed-islands](https://github.com/lowkeyprisha/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/lowkeyprisha/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/lowkeyprisha/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -208,6 +209,7 @@ LeetCode solutions for DSA and competitive programming practice.
 ## Hash Table
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/lowkeyprisha/Leetcode/tree/master/0133-clone-graph) |
 | [1096-brace-expansion-ii](https://github.com/lowkeyprisha/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/lowkeyprisha/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/lowkeyprisha/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -260,6 +262,7 @@ LeetCode solutions for DSA and competitive programming practice.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/lowkeyprisha/Leetcode/tree/master/0133-clone-graph) |
 | [1096-brace-expansion-ii](https://github.com/lowkeyprisha/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/lowkeyprisha/Leetcode/tree/master/1254-number-of-closed-islands) |
 ## Bracket Sequences
@@ -293,6 +296,7 @@ LeetCode solutions for DSA and competitive programming practice.
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/lowkeyprisha/Leetcode/tree/master/0133-clone-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/lowkeyprisha/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
