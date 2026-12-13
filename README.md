@@ -6,6 +6,7 @@ LeetCode solutions for DSA and competitive programming practice.
 ## Array
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/lowkeyprisha/Leetcode/tree/master/0198-house-robber) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/lowkeyprisha/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0835-image-overlap](https://github.com/lowkeyprisha/Leetcode/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/lowkeyprisha/Leetcode/tree/master/1254-number-of-closed-islands) |
@@ -130,6 +131,7 @@ LeetCode solutions for DSA and competitive programming practice.
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/lowkeyprisha/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0115-distinct-subsequences](https://github.com/lowkeyprisha/Leetcode/tree/master/0115-distinct-subsequences) |
+| [0198-house-robber](https://github.com/lowkeyprisha/Leetcode/tree/master/0198-house-robber) |
 | [0397-integer-replacement](https://github.com/lowkeyprisha/Leetcode/tree/master/0397-integer-replacement) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/lowkeyprisha/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/lowkeyprisha/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
