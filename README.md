@@ -14,6 +14,7 @@ LeetCode solutions for DSA and competitive programming practice.
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/lowkeyprisha/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/lowkeyprisha/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/lowkeyprisha/Leetcode/tree/master/1872-stone-game-viii) |
+| [1992-find-all-groups-of-farmland](https://github.com/lowkeyprisha/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/lowkeyprisha/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/lowkeyprisha/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2295-replace-elements-in-an-array](https://github.com/lowkeyprisha/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -200,6 +201,7 @@ LeetCode solutions for DSA and competitive programming practice.
 | ------- |
 | [0133-clone-graph](https://github.com/lowkeyprisha/Leetcode/tree/master/0133-clone-graph) |
 | [1254-number-of-closed-islands](https://github.com/lowkeyprisha/Leetcode/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/lowkeyprisha/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/lowkeyprisha/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/lowkeyprisha/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
@@ -233,6 +235,7 @@ LeetCode solutions for DSA and competitive programming practice.
 | ------- |
 | [0835-image-overlap](https://github.com/lowkeyprisha/Leetcode/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/lowkeyprisha/Leetcode/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/lowkeyprisha/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3665-twisted-mirror-path-count](https://github.com/lowkeyprisha/Leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/lowkeyprisha/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Geometry
@@ -265,6 +268,7 @@ LeetCode solutions for DSA and competitive programming practice.
 | [0133-clone-graph](https://github.com/lowkeyprisha/Leetcode/tree/master/0133-clone-graph) |
 | [1096-brace-expansion-ii](https://github.com/lowkeyprisha/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/lowkeyprisha/Leetcode/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/lowkeyprisha/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Bracket Sequences
 |  |
 | ------- |
