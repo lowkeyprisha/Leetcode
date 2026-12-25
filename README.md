@@ -52,6 +52,7 @@ LeetCode solutions for DSA and competitive programming practice.
 |  |
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/lowkeyprisha/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/lowkeyprisha/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/lowkeyprisha/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/lowkeyprisha/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/lowkeyprisha/Leetcode/tree/master/1872-stone-game-viii) |
@@ -78,6 +79,7 @@ LeetCode solutions for DSA and competitive programming practice.
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/lowkeyprisha/Leetcode/tree/master/0397-integer-replacement) |
+| [0672-bulb-switcher-ii](https://github.com/lowkeyprisha/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/lowkeyprisha/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/lowkeyprisha/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/lowkeyprisha/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -204,6 +206,7 @@ LeetCode solutions for DSA and competitive programming practice.
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/lowkeyprisha/Leetcode/tree/master/0133-clone-graph) |
+| [0672-bulb-switcher-ii](https://github.com/lowkeyprisha/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/lowkeyprisha/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/lowkeyprisha/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/lowkeyprisha/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -272,6 +275,7 @@ LeetCode solutions for DSA and competitive programming practice.
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/lowkeyprisha/Leetcode/tree/master/0133-clone-graph) |
+| [0672-bulb-switcher-ii](https://github.com/lowkeyprisha/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/lowkeyprisha/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/lowkeyprisha/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/lowkeyprisha/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
