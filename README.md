@@ -54,6 +54,7 @@ LeetCode solutions for DSA and competitive programming practice.
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/lowkeyprisha/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0672-bulb-switcher-ii](https://github.com/lowkeyprisha/Leetcode/tree/master/0672-bulb-switcher-ii) |
+| [1025-divisor-game](https://github.com/lowkeyprisha/Leetcode/tree/master/1025-divisor-game) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/lowkeyprisha/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/lowkeyprisha/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/lowkeyprisha/Leetcode/tree/master/1872-stone-game-viii) |
@@ -134,6 +135,7 @@ LeetCode solutions for DSA and competitive programming practice.
 ## Game Theory
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/lowkeyprisha/Leetcode/tree/master/1025-divisor-game) |
 | [1872-stone-game-viii](https://github.com/lowkeyprisha/Leetcode/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/lowkeyprisha/Leetcode/tree/master/1927-sum-game) |
 ## Dynamic Programming
@@ -143,6 +145,7 @@ LeetCode solutions for DSA and competitive programming practice.
 | [0115-distinct-subsequences](https://github.com/lowkeyprisha/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/lowkeyprisha/Leetcode/tree/master/0198-house-robber) |
 | [0397-integer-replacement](https://github.com/lowkeyprisha/Leetcode/tree/master/0397-integer-replacement) |
+| [1025-divisor-game](https://github.com/lowkeyprisha/Leetcode/tree/master/1025-divisor-game) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/lowkeyprisha/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/lowkeyprisha/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/lowkeyprisha/Leetcode/tree/master/1872-stone-game-viii) |
@@ -331,4 +334,12 @@ LeetCode solutions for DSA and competitive programming practice.
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lowkeyprisha/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/lowkeyprisha/Leetcode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/lowkeyprisha/Leetcode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
